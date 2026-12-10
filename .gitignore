@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.DS_Store
+*.aux
+*.log
+*.bbl
+*.blg
+*.out
+# trained solvers, results and the local pool (see scripts/quickstart.sh)
+/runs
+/results
+/pool.json
+/.venv
+# analysis outputs: built from the on-request grades and transcripts
+/paper/analysis/*.json
+/paper/analysis/final_texts_key.csv
